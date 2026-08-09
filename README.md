@@ -13,10 +13,23 @@
 
 Reads watched repos from ~/Library/Application Support/CIPRBar/repos.txt (one "owner/repo" per line) and shows, per repo: latest CI run conclusion + open PR count. Click a repo to open it on GitHub.
 
+## Installation
+
+Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+
+```bash
+git clone https://github.com/SUDARSHANCHAUDHARI/CIPRBar.git
+cd CIPRBar
+```
+
 ## Requirements
 
 - SwiftBar or xbar (to run as a menu-bar plugin)
 - GitHub CLI (`gh`), authenticated
+
+## Tools catalog
+
+Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
