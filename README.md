@@ -13,6 +13,13 @@
 
 Reads watched repos from ~/Library/Application Support/CIPRBar/repos.txt (one "owner/repo" per line) and shows, per repo: latest CI run conclusion + open PR count. Click a repo to open it on GitHub.
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="CIPRBar screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
