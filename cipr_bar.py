@@ -4,7 +4,7 @@
 # <xbar.author>Sudarshan</xbar.author>
 # <xbar.desc>Menu-bar GitHub Actions status + open PRs across watched repos.</xbar.desc>
 # <xbar.dependencies>python3,gh</xbar.dependencies>
-"""CIPRBar — SwiftBar/xbar plugin. [UNVERIFIED — needs gh auth + network]
+"""CIPRBar — SwiftBar/xbar plugin. [needs gh auth + network]
 
 Reads watched repos from ~/Library/Application Support/CIPRBar/repos.txt (one "owner/repo"
 per line) and shows, per repo: latest CI run conclusion + open PR count. Click a repo to
@@ -69,6 +69,6 @@ print("About CIPRBar")
 print("-- Version: 1.0")
 print("-- Author: Sudarshan Chaudhari")
 print("-- Company: SudarshanTechLabs")
-print("-- © 2026 SudarshanTechLabs. All rights reserved.")
+print("-- © 2026 SudarshanTechLabs. MIT License.")
 print("-- sunny.sudarshan@gmail.com | href=mailto:sunny.sudarshan@gmail.com")
 print("Refresh | refresh=true")
