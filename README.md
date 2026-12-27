@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
 
-> ⚠️ **v1.0 — written but not yet verified on-device.** Test on your machine before relying on it.
+> **Note:** the scripts are tested on macOS, but not yet inside SwiftBar itself.
 
 Reads watched repos from ~/Library/Application Support/CIPRBar/repos.txt (one "owner/repo" per line) and shows, per repo: latest CI run conclusion + open PR count. Click a repo to open it on GitHub.
 
@@ -37,7 +37,7 @@ ln -sf "$PWD/CIPRBar/cipr_bar.py" "$HOME/Library/Application Support/SwiftBar/Pl
 
 ## Tools catalog
 
-Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
+Part of the [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
